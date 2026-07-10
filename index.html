@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rohit & Juni — Wedding Invitation</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Great+Vibes&family=Cinzel:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+
+  <!-- ================= FALLING PETALS (site-wide) ================= -->
+  <div id="petal-layer" aria-hidden="true"></div>
+
+  <!-- ================= ENVELOPE INTRO ================= -->
+  <div id="envelope-screen">
+    <div class="envelope-wrap" id="envelopeWrap">
+      <div class="env-pattern">
+        <svg class="vine" viewBox="0 0 200 260" xmlns="http://www.w3.org/2000/svg">
+          <path d="M20 10 C 60 60, 10 100, 50 150 S 90 220, 60 250" stroke="#f3d9a8" stroke-width="1.2" fill="none"/>
+          <path d="M180 10 C 140 60, 190 100, 150 150 S 110 220, 140 250" stroke="#f3d9a8" stroke-width="1.2" fill="none"/>
+        </svg>
+        <div class="env-flap"></div>
+        <div class="env-seal" id="sealBtn">Tap<br>to<br>open</div>
+        <div class="env-flash"></div>
+        <div class="env-invited">YOU ARE INVITED</div>
+      </div>
+      <div class="tap-hint">TAP THE SEAL</div>
+    </div>
+  </div>
+
+  <!-- ================= HERO / NAMES ================= -->
+  <section id="hero">
+    <div class="hero-arch-glow"></div>
+    <svg class="corner-vine tl" viewBox="0 0 100 100"><path d="M5 5 Q40 5 40 40 Q40 70 70 70" stroke="currentColor" stroke-width="1" fill="none"/></svg>
+    <svg class="corner-vine br" viewBox="0 0 100 100"><path d="M5 5 Q40 5 40 40 Q40 70 70 70" stroke="currentColor" stroke-width="1" fill="none"/></svg>
+
+    <div class="hero-arch"></div>   
+    <div class="ganesha-container">
+      <picture>
+        <source type="image/webp" srcset="images/ganesha-480.webp 480w, ganesha.png 800w" sizes="(max-width:480px) 40vw, 180px">
+        <img src="images/ganesha-480.png" alt="Lord Ganesha" class="ganesha-img" loading="lazy">
+      </picture>
+    </div>
+
+    <div class="hero-heart">♥️</div>
+    <p class="hero-eyebrow">We are honored to welcome you to<br>the wedding celebration of</p>
+
+    <h1 class="hero-name groom">Rohit</h1>
+    <p class="hero-sub g">Son of Indu Devi</p>
+
+    <div class="hero-amp">&amp;</div>
+
+    <h1 class="hero-name bride">Juni</h1>
+    <p class="hero-sub b">Daughter of Annu Sharma </p>
+
+    <div class="scroll-cue">SCROLL<span class="chev">⌄</span></div>
+  </section>
+
+  <!-- ================= SCRATCH TO REVEAL ================= -->
+  <section id="scratch-section">
+    <div class="reveal">
+      <p class="eyebrow-script">blessed occasion ♥️</p>
+      <div class="divider"><span class="heart">♥️</span></div>
+      <h2>Scratch to Reveal</h2>
+      <div class="scratch-box">
+        <div class="scratch-reveal">
+          <div class="date">December 02, 2026</div>
+          <div class="day"> Wednesday · 07:00 PM</div>
+        </div>
+        <canvas class="scratch-canvas" id="scratchCanvas" width="230" height="230"></canvas>
+      </div>
+      <p class="scratch-hint" id="scratchHint">swipe your finger over the heart ✦</p>
+    </div>
+  </section>
+
+  <!-- ================= COUNTDOWN ================= -->
+  <section id="countdown-section">
+    <div class="reveal">
+      <div class="gallery" id="gallery">
+        <picture>
+          <source type="image/webp" srcset="images/photo2-400.webp 400w, images/photo2-800.webp 800w, images/photo2-1200.webp 1200w" sizes="100vw">
+          <img src="images/photo2-800.jpg" srcset="images/photo2-400.jpg 400w, images/photo2-800.jpg 800w, images/photo2-1200.jpg 1200w" sizes="100vw" alt="wedding moment" loading="lazy">
+        </picture>
+        <picture>
+          <source type="image/webp" srcset="images/photo1-400.webp 400w, images/photo1-800.webp 800w, images/photo1-1200.webp 1200w" sizes="100vw">
+          <img src="images/photo1-800.jpg" srcset="images/photo1-400.jpg 400w, images/photo1-800.jpg 800w, images/photo1-1200.jpg 1200w" sizes="100vw" alt="wedding moment" loading="lazy">
+        </picture>
+        <picture>
+          <source type="image/webp" srcset="images/photo3-400.webp 400w, images/photo3-800.webp 800w, images/photo3-1200.webp 1200w" sizes="100vw">
+          <img src="images/photo3-800.jpg" srcset="images/photo3-400.jpg 400w, images/photo3-800.jpg 800w, images/photo3-1200.jpg 1200w" sizes="100vw" alt="wedding moment" loading="lazy">
+        </picture>
+      </div>
+      <h2>Counting Down to Forever</h2>
+      <div class="divider"><span class="heart">♥️</span></div>
+      <div class="timer-grid">
+        <div class="timer-cell"><b id="cdDays">00</b><span>Days</span></div>
+        <div class="timer-cell"><b id="cdHours">00</b><span>Hours</span></div>
+        <div class="timer-cell"><b id="cdMins">00</b><span>Minutes</span></div>
+        <div class="timer-cell"><b id="cdSecs">00</b><span>Seconds</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= VENUE ================= -->
+  <section id="venue-section">
+    <div class="reveal">
+        <h2>Wedding Venue</h2>
+      <div class="divider"><span class="heart">♥️</span></div>
+      <p class="name">Hotel Harsh Garden</p>
+      <p class="addr"> Shinghaul,Begusarai</p>
+      <svg class="venue-illustration" viewBox="0 0 260 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g stroke="#c9a08f" stroke-width="1.2">
+          <rect x="30" y="60" width="200" height="45" />
+          <path d="M30 60 L130 15 L230 60" />
+          <circle cx="130" cy="15" r="6" />
+          <line x1="70" y1="60" x2="70" y2="105"/>
+          <line x1="190" y1="60" x2="190" y2="105"/>
+          <line x1="130" y1="60" x2="130" y2="105"/>
+        </g>
+      </svg>
+      
+      <a class="btn-maps"
+   href="https://maps.app.goo.gl/fRVJFBhY3vKhBXBG8"
+   target="_blank"
+   rel="noopener">
+  View on Google Maps
+</a>
+      
+
+    
+    </div>
+  </section>
+
+  <!-- ================= TIMELINE ================= -->
+  <section id="timeline-section">
+    <div class="reveal">
+      <h2>Program Timeline</h2>
+      <div class="divider"><span class="heart">♥️</span></div>
+      </div>
+      <div class="tl-item">
+        <b>Katha & Matkor ceremony</b>
+        <div class="when">December 01, 2026 , 10:00 Am</div>
+        
+      </div>
+      <div class="tl-item">
+        <b>Haldi💛 Ceremony</b>
+        <div class="when">December 01, 2026 , 06:00 PM</div>
+        <p>We warmly welcome you!</p>
+        </div>
+      <div class="tl-item">
+        <b>Mehndi💚 Ceremony</b>
+        <div class="when">December 01, 2026 , 08:00 PM</div>
+        <p>We warmly welcome you!</p>
+        </div>
+      
+    
+  </section>
+
+  <!-- ================= ACCOMMODATION + GIFTS ================= -->
+  <section id="extra-section">
+    <div class="reveal extra-block">
+      <div class="icon-badge">⌂</div>
+        <h3>Accommodation</h3>
+    </div>
+    <div class="reveal extra-block">
+      <div class="icon-badge">🎁</div>
+      <h3>Gifts</h3>
+      <p>Your love, blessings, and presence are the greatest gifts we could ask for.</p>
+    </div>
+  </section>
+
+
+
+  <!-- ================= CLOSING ================= -->
+  <section id="closing-section">
+    <p class="msg">We can't wait to<br>celebrate with you!</p>
+    <p class="names">Rohit &amp; Juni</p>
+    <p class="credit"></p>
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+<footer>
+  <p> © 2026 Abhinav Awigyey. All rights reserved. </p>
+  <p>Designed & Developed by Abhinav Awigyey</p>
+  </footer> 
+</body>
+</html>
